@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-labelledby="porch-title porch-desc">
+  <title id="porch-title">Pete the Pumpkin on the porch</title>
+  <desc id="porch-desc">A night porch with a 7 inch pumpkin face, a camera, a microphone, and speakers. A visitor in a bee costume stands close enough for Pete to invite them, roast the costume, and say goodbye when they leave.</desc>
+  <rect width="960" height="560" fill="#0b1020"/>
+  <circle cx="848" cy="58" r="26" fill="#f4e7b0"/>
+  <circle cx="836" cy="50" r="26" fill="#0b1020"/>
+  <g fill="#d9e4ff" opacity="0.75">
+    <circle cx="70" cy="42" r="1.6"/>
+    <circle cx="132" cy="78" r="1.2"/>
+    <circle cx="208" cy="36" r="1.4"/>
+    <circle cx="286" cy="64" r="1.1"/>
+    <circle cx="358" cy="30" r="1.5"/>
+    <circle cx="468" cy="50" r="1.2"/>
+    <circle cx="552" cy="28" r="1.4"/>
+    <circle cx="648" cy="70" r="1.1"/>
+    <circle cx="730" cy="38" r="1.3"/>
+    <circle cx="910" cy="108" r="1.2"/>
+  </g>
+  <polygon points="36,148 480,58 924,148" fill="#24180f"/>
+  <polygon points="68,148 480,74 892,148" fill="#3a2718"/>
+  <rect x="62" y="148" width="16" height="250" fill="#3b2a1c"/>
+  <rect x="882" y="148" width="16" height="250" fill="#3b2a1c"/>
+  <rect x="0" y="392" width="960" height="168" fill="#1a2233"/>
+  <rect x="0" y="380" width="960" height="14" fill="#2a3348"/>
+
+  <text x="480" y="176" text-anchor="middle" fill="#f3d7a1" font-family="Georgia, serif" font-size="18">7 inch face, 800×480</text>
+  <rect x="292" y="188" width="376" height="200" rx="10" fill="#12151c" stroke="#6b7280" stroke-width="4"/>
+  <rect x="306" y="202" width="348" height="172" rx="6" fill="#1a0d08"/>
+  <ellipse cx="480" cy="292" rx="122" ry="74" fill="#e36b12"/>
+  <ellipse cx="480" cy="292" rx="112" ry="66" fill="#f08a1c"/>
+  <path d="M468 220c8-18 22-22 28-8 2 8-4 16-12 18" fill="#3f7a2a"/>
+  <polygon points="428,274 456,262 448,292" fill="#2a1208"/>
+  <polygon points="532,274 504,262 512,292" fill="#2a1208"/>
+  <polygon points="468,298 480,284 492,298 480,310" fill="#2a1208"/>
+  <path d="M428 328c20 24 84 24 104 0-18 12-86 12-104 0z" fill="#2a1208"/>
+
+  <rect x="214" y="248" width="58" height="38" rx="6" fill="#2b3344" stroke="#9aa3b5"/>
+  <circle cx="243" cy="267" r="11" fill="#111827"/>
+  <circle cx="243" cy="267" r="5" fill="#7dd3fc"/>
+  <text x="243" y="306" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="13">camera</text>
+
+  <rect x="704" y="236" width="28" height="58" rx="12" fill="#374151" stroke="#9aa3b5"/>
+  <rect x="712" y="294" width="12" height="22" fill="#6b7280"/>
+  <text x="718" y="336" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="13">mic</text>
+  <rect x="752" y="300" width="74" height="44" rx="6" fill="#1f2937" stroke="#9aa3b5"/>
+  <circle cx="776" cy="322" r="11" fill="#111827"/>
+  <circle cx="804" cy="322" r="11" fill="#111827"/>
+  <text x="789" y="364" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="13">speakers</text>
+
+  <rect x="430" y="400" width="100" height="42" rx="6" fill="#14532d" stroke="#86efac"/>
+  <text x="480" y="427" text-anchor="middle" fill="#dcfce7" font-family="sans-serif" font-size="14">Jetson</text>
+
+  <ellipse cx="128" cy="438" rx="36" ry="10" fill="#000" opacity="0.35"/>
+  <ellipse cx="96" cy="292" rx="18" ry="10" fill="#f8fafc" opacity="0.9"/>
+  <ellipse cx="160" cy="292" rx="18" ry="10" fill="#f8fafc" opacity="0.9"/>
+  <rect x="110" y="308" width="36" height="72" rx="10" fill="#f5c518"/>
+  <rect x="110" y="326" width="36" height="8" fill="#1f2937"/>
+  <rect x="110" y="346" width="36" height="8" fill="#1f2937"/>
+  <circle cx="128" cy="286" r="22" fill="#f8d7b0"/>
+  <path d="M106 282c8-22 36-22 44 0v-8c-6-16-38-16-44 0z" fill="#1f2937"/>
+  <rect x="114" y="378" width="10" height="50" fill="#1e3a5f"/>
+  <rect x="132" y="378" width="10" height="50" fill="#1e3a5f"/>
+  <text x="128" y="462" text-anchor="middle" fill="#e5e7eb" font-family="sans-serif" font-size="14">visitor, close enough</text>
+
+  <rect x="86" y="168" width="196" height="52" rx="12" fill="#fff7d6"/>
+  <polygon points="128,220 150,220 128,248" fill="#fff7d6"/>
+  <text x="184" y="190" text-anchor="middle" fill="#3f2a12" font-family="Georgia, serif" font-size="14">Come up here. I want</text>
+  <text x="184" y="208" text-anchor="middle" fill="#3f2a12" font-family="Georgia, serif" font-size="14">to see that costume.</text>
+  <path d="M250 268c40-8 78-4 118 8" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="6 5"/>
+
+  <text x="480" y="528" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="14">A visit opens when a person fills about a fifth of the camera frame, and it ends about 4 seconds after they leave.</text>
+</svg>

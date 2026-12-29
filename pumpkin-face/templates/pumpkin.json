@@ -1,0 +1,32 @@
+{
+  "name": "pumpkin",
+  "shell": "pumpkin",
+  "base": {
+    "eye_open": 1.0, "eye_scale": 1.0, "brow_y": -1.25, "brow_slope": 0.0, "cheek": 0.0,
+    "mouth_open": 0.1, "smile": 0.6, "skew": 0.0, "mouth_width": 1.0, "round": 0.85, "teeth": 1.0,
+    "mouth_shift": 0.0, "r": 255.0, "g": 140.0, "b": 30.0, "bright": 1.0, "flicker": 1.0,
+    "tremble": 0.0, "gaze_x": 0.0, "gaze_y": 0.0, "nose": 1.0
+  },
+  "moods": {
+    "idle": {},
+    "happy": {"cheek": 0.42, "brow_y": -1.3, "smile": 1.0, "mouth_open": 0.22, "mouth_width": 1.06, "bright": 1.15, "r": 255, "g": 172, "b": 48},
+    "sinister": {"eye_open": 0.78, "brow_y": -0.62, "brow_slope": 0.4, "cheek": 0.22, "smile": 0.95, "skew": 0.45, "mouth_open": 0.05, "mouth_width": 1.12, "round": 1.1, "bright": 0.9, "r": 125, "g": 255, "b": 70, "flicker": 1.5},
+    "angry": {"brow_y": -0.6, "brow_slope": 0.55, "eye_scale": 0.96, "smile": -0.5, "mouth_open": 0.26, "teeth": 1.45, "round": 1.1, "bright": 1.15, "r": 255, "g": 48, "b": 16, "flicker": 1.8, "tremble": 1.0, "nose": 1.18},
+    "scared": {"eye_scale": 1.18, "brow_y": -0.72, "brow_slope": -0.28, "smile": -0.3, "mouth_open": 0.45, "mouth_width": 0.62, "round": 0.55, "teeth": 0.6, "bright": 0.95, "r": 255, "g": 165, "b": 70, "flicker": 1.6, "tremble": 0.6},
+    "sad": {"brow_y": -0.66, "brow_slope": -0.38, "eye_open": 0.92, "smile": -0.85, "mouth_open": 0.05, "mouth_width": 0.82, "bright": 0.68, "r": 255, "g": 118, "b": 36, "flicker": 0.55, "gaze_y": 0.45},
+    "sleepy": {"eye_open": 0.3, "smile": 0.35, "mouth_open": 0.04, "mouth_width": 0.9, "bright": 0.5, "flicker": 0.45, "gaze_y": 0.3}
+  },
+  "triggers": {
+    "laugh": {"seconds": 2.6, "pose": {"eye_open": 0.6, "cheek": 0.7, "brow_y": -1.3, "brow_slope": 0.0, "smile": 1.1, "mouth_width": 1.08, "bright": 1.25, "r": 255, "g": 180, "b": 55}},
+    "scream": {"seconds": 2.2, "pose": {"eye_scale": 1.28, "eye_open": 1.0, "brow_y": -0.72, "brow_slope": -0.3, "cheek": 0.0, "smile": -0.25, "mouth_width": 0.78, "round": 0.5, "teeth": 1.6, "bright": 1.45, "r": 255, "g": 60, "b": 24}},
+    "startle": {"seconds": 0.9, "pose": {"eye_scale": 1.32, "eye_open": 1.0, "brow_y": -1.4, "brow_slope": 0.0, "cheek": 0.0, "smile": 0.0, "mouth_width": 0.55, "round": 0.5, "teeth": 0.6, "bright": 1.7, "r": 255, "g": 232, "b": 190}}
+  },
+  "visemes": {
+    "closed": {"open": 0.0, "width": 0.95},
+    "slight": {"open": 0.3, "width": 1.0},
+    "wide": {"open": 1.0, "width": 1.02},
+    "round": {"open": 0.6, "width": 0.58, "round": 0.45},
+    "teeth": {"open": 0.4, "width": 1.18, "teeth": 1.3},
+    "bite": {"open": 0.15, "width": 1.0, "teeth": 1.6}
+  }
+}

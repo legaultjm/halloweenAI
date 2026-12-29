@@ -1,0 +1,4 @@
+numpy
+pygame>=2.1
+# optional: LipSyncPlayer (audio playback + mouth sync). Also needs: sudo apt install libportaudio2
+sounddevice

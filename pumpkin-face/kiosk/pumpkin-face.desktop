@@ -1,0 +1,8 @@
+# Autostart on the normal desktop (simpler, uses more memory than the bare-X service).
+# Replace YOUR_USER, then copy to ~/.config/autostart/
+[Desktop Entry]
+Type=Application
+Name=Pumpkin Face
+Exec=python3 /home/YOUR_USER/pumpkin-face/pumpkin_face.py
+X-GNOME-Autostart-enabled=true
+X-GNOME-Autostart-Delay=3

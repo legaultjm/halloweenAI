@@ -1,0 +1,22 @@
+# Boots straight into the face on a bare X server (no GNOME desktop).
+# Install:  see README.md -> "Run on boot without the desktop"
+#   1. Replace YOUR_USER below (twice) with your Linux user name.
+#   2. sudo cp kiosk/pumpkin-face.service /etc/systemd/system/
+#   3. sudo systemctl daemon-reload && sudo systemctl enable --now pumpkin-face
+[Unit]
+Description=Pumpkin face (bare X, fullscreen)
+After=systemd-user-sessions.service
+Conflicts=getty@tty1.service
+
+[Service]
+User=YOUR_USER
+WorkingDirectory=/home/YOUR_USER/pumpkin-face
+# -s 0 -dpms: never blank the screen.  -nocursor: hide the mouse pointer.
+ExecStart=/usr/bin/xinit /usr/bin/python3 /home/YOUR_USER/pumpkin-face/pumpkin_face.py -- :0 vt1 -nocursor -s 0 -dpms
+Restart=always
+RestartSec=2
+StandardInput=tty
+TTYPath=/dev/tty1
+
+[Install]
+WantedBy=multi-user.target

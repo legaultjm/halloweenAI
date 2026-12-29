@@ -1,0 +1,10 @@
+.env
+models/*.pt
+models/*.onnx
+captures/
+camera-test.jpg
+logs/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

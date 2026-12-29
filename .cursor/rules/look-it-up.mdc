@@ -1,0 +1,14 @@
+---
+description: Look up current vendor docs and read the machine before changing it
+alwaysApply: true
+---
+
+# Look it up before changing the machine
+
+When the next step depends on how an OS, product, or vendor tool actually works, search the current documentation and read the live state before telling the user to change anything. Memory of a happy path is not enough.
+
+- Do not repeat an install, repair, or service start that already failed or that the machine shows is already done.
+- Do not add firewall rules, reinstall features, or run repair scripts until the current policy and the matching doc have been read.
+- A component that is installed and listening is not "missing." Find why traffic is dropped before replacing it.
+
+Example: Windows OpenSSH was installed, `sshd` was running, and `OpenSSH-Server-In-TCP` already allowed port 22 on Private networks. Ethernet was Public, so that rule did not apply. The fix was to mark the network Private. Reinstalling OpenSSH or adding another allow rule was the wrong move.

@@ -1,0 +1,22 @@
+---
+description: How the voice pipeline talks to the pumpkin face (pumpkin_face.py / face_client.py)
+alwaysApply: false
+---
+# Pumpkin face integration
+
+- The face is a separate process: `pumpkin_face.py` (pygame, procedural, no image assets). Do not
+  import it from the pipeline and do not add a browser, web server, PNG frames or video for the face.
+- The pipeline controls it only through `face_client.FaceClient` (fire-and-forget JSON over UDP
+  127.0.0.1:5005). Never block or retry on face calls; the face may be down.
+- Moods (loop until changed): idle, happy, sinister, angry, scared, sad, sleepy.
+- States: idle, listening, thinking, talking, sleeping. Set `thinking` before the LLM call,
+  `listening` while capturing the mic, `idle` when done. Talking is inferred from audio.
+- Triggers (one-shot, then back to the mood): laugh, scream, startle.
+- Lip sync: play TTS audio through `LipSyncPlayer.feed()/play()` so mouth levels are timed to the
+  speaker. If audio is played elsewhere, call `FaceClient.envelope(pcm, sr, start_at=time.monotonic())`
+  right as playback starts. Timestamps are `time.monotonic()` on the same machine.
+- Visemes are optional hints: closed, slight, wide, round, teeth, bite (`FaceClient.viseme` / `visemes`).
+- LLM text: run streamed tokens through `MoodTagParser.feed()`; send only ("text", ...) items to TTS
+  and `face.dispatch()` the ("event", ...) items. Use `SYSTEM_PROMPT_SNIPPET` in the system prompt.
+- To add a mood: add a dict to `MOODS` in pumpkin_face.py (only the params that differ from `BASE`),
+  then add the name to `MOODS` in face_client.py and to the prompt snippet.
