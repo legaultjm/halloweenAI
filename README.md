@@ -186,3 +186,7 @@ Git ignores `captures/` and `logs/`. Put up a sign so visitors know, and clear b
 - **Speech:** [Chatterbox-Turbo](https://huggingface.co/ResembleAI/chatterbox-turbo) by Resemble AI
 - **Hearing:** [Moonshine Base](https://huggingface.co/onnx-community/moonshine-base-ONNX)
 - **Sight:** [YOLOv8n](https://docs.ultralytics.com/models/yolov8/) by Ultralytics and [Qwen3-VL](https://huggingface.co/Qwen/Qwen3-VL-30B-A3B-Instruct)
+
+## License
+
+The code in this repo is under the [MIT License](LICENSE). The models Pete uses are not included and have their own licenses. In particular, YOLOv8 is AGPL-3.0, so check its terms before you share or sell something built with it.
